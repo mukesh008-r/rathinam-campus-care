@@ -1,0 +1,19 @@
+[theme]
+primaryColor = "#9E1B9B"
+font = "sans serif"
+baseRadius = "12px"
+buttonRadius = "12px"
+
+[theme.light]
+primaryColor = "#9E1B9B"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F7F3FA"
+textColor = "#1E293B"
+linkColor = "#118CD1"
+
+[theme.dark]
+primaryColor = "#D946EF"
+backgroundColor = "#0F172A"
+secondaryBackgroundColor = "#1E293B"
+textColor = "#F8FAFC"
+linkColor = "#38BDF8"

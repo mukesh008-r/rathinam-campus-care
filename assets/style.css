@@ -1,0 +1,255 @@
+/* Mobile-first app styling for Rathinam Campus Care */
+
+/* Hide default Streamlit hamburger menu and default footer for a clean app look */
+#MainMenu {
+    visibility: hidden;
+}
+footer {
+    visibility: hidden;
+}
+header[data-testid="stHeader"] {
+    background: transparent;
+}
+
+/* Consistent mobile-friendly spacing and large touch targets */
+.block-container {
+    padding-top: 1.2rem;
+    padding-bottom: 3rem;
+    max-width: 1120px;
+}
+
+div.stButton > button,
+div.stDownloadButton > button,
+div[data-testid="stFormSubmitButton"] > button {
+    min-height: 48px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 0.98rem;
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+div.stButton > button:hover,
+div[data-testid="stFormSubmitButton"] > button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(158, 27, 155, 0.18);
+}
+
+/* Keep the Rathinam logo crisp and readable in both light and dark modes */
+.logo-surface {
+    background-color: #FFFFFF;
+    padding: 0.55rem 0.9rem;
+    border-radius: 12px;
+    display: inline-block;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+    border: 1px solid rgba(148, 163, 184, 0.25);
+}
+
+/* Top branded page banner */
+.rathinam-banner {
+    background: linear-gradient(120deg, #9E1B9B 0%, #118CD1 60%, #F07822 100%);
+    color: #FFFFFF;
+    padding: 1.1rem 1.4rem;
+    border-radius: 16px;
+    margin-bottom: 1rem;
+    box-shadow: 0 6px 18px rgba(158, 27, 155, 0.18);
+}
+.rathinam-banner h1 {
+    margin: 0;
+    font-size: 1.65rem;
+    color: #FFFFFF;
+    font-weight: 700;
+}
+.rathinam-banner p {
+    margin: 0.25rem 0 0 0;
+    font-size: 0.95rem;
+    color: rgba(255, 255, 255, 0.92);
+}
+
+/* Instruction bar below banner */
+.campus-instruction {
+    background-color: #FFF7ED;
+    border-left: 5px solid #F07822;
+    padding: 0.75rem 1rem;
+    border-radius: 10px;
+    color: #7C2D12;
+    margin-bottom: 1.15rem;
+    font-size: 0.95rem;
+}
+
+/* App-style complaint card */
+.app-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-top: 4px solid #9E1B9B;
+    border-radius: 16px;
+    padding: 1.2rem 1.3rem;
+    margin-top: 0.75rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+    color: #1E293B;
+}
+.app-card-title {
+    margin: 0 0 0.45rem 0;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #9E1B9B;
+}
+.app-card-meta {
+    color: #475569;
+    font-size: 0.92rem;
+    margin: 0.35rem 0;
+}
+
+/* Step progress bar inside complaint cards */
+.progress-track {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    margin: 0.9rem 0 0.4rem 0;
+    flex-wrap: wrap;
+}
+.progress-step {
+    flex: 1;
+    min-width: 72px;
+    text-align: center;
+    padding: 0.42rem 0.35rem;
+    border-radius: 10px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    background-color: #F1F5F9;
+    color: #64748B;
+    border: 1px solid #E2E8F0;
+}
+.progress-step.done {
+    background-color: #E0F2FE;
+    color: #0369A1;
+    border-color: #7DD3FC;
+}
+.progress-step.active {
+    background-color: #9E1B9B;
+    color: #FFFFFF;
+    border-color: #9E1B9B;
+    box-shadow: 0 2px 8px rgba(158, 27, 155, 0.25);
+}
+.progress-step.rejected {
+    background-color: #FEE2E2;
+    color: #991B1B;
+    border-color: #FCA5A5;
+}
+
+/* Home page app-icon tile look */
+.tile-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 16px;
+    padding: 0.9rem 0.65rem 0.45rem 0.65rem;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(15, 23, 42, 0.05);
+    margin-bottom: 0.45rem;
+}
+.tile-icon-circle {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    margin: 0 auto 0.45rem auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.45rem;
+    color: #FFFFFF;
+}
+
+/* Sharing & Install box */
+.share-box {
+    background-color: #F8FAFC;
+    border: 1px solid #CBD5E1;
+    border-left: 5px solid #118CD1;
+    border-radius: 14px;
+    padding: 1rem 1.2rem;
+    margin-top: 0.6rem;
+    margin-bottom: 1rem;
+    color: #1E293B;
+}
+
+.whatsapp-btn {
+    display: inline-block;
+    background-color: #16A34A;
+    color: #FFFFFF !important;
+    text-decoration: none;
+    padding: 0.7rem 1.2rem;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    margin-top: 0.4rem;
+    box-shadow: 0 3px 10px rgba(22, 163, 74, 0.25);
+}
+.whatsapp-btn:hover {
+    background-color: #15803D;
+    color: #FFFFFF !important;
+}
+
+/* Custom branded footer */
+.rathinam-footer {
+    margin-top: 2.5rem;
+    padding: 1rem 0.5rem;
+    border-top: 1px solid rgba(148, 163, 184, 0.35);
+    text-align: center;
+    font-size: 0.88rem;
+    color: #64748B;
+}
+
+/* Dark mode support following user's system setting */
+@media (prefers-color-scheme: dark) {
+    .campus-instruction {
+        background-color: #2A1F14;
+        color: #FED7AA;
+        border-left-color: #F07822;
+    }
+    .app-card {
+        background-color: #1E293B;
+        border-color: #334155;
+        color: #F1F5F9;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+    }
+    .app-card-title {
+        color: #F0ABFC;
+    }
+    .app-card-meta {
+        color: #CBD5E1;
+    }
+    .progress-step {
+        background-color: #0F172A;
+        color: #94A3B8;
+        border-color: #334155;
+    }
+    .progress-step.done {
+        background-color: #0C4A6E;
+        color: #BAE6FD;
+        border-color: #0284C7;
+    }
+    .tile-card {
+        background-color: #1E293B;
+        border-color: #334155;
+        color: #F1F5F9;
+    }
+    .share-box {
+        background-color: #1E293B;
+        border-color: #334155;
+        color: #F1F5F9;
+    }
+    .rathinam-footer {
+        color: #94A3B8;
+    }
+}
+
+/* Small screen adjustments */
+@media (max-width: 640px) {
+    .rathinam-banner h1 {
+        font-size: 1.3rem;
+    }
+    .block-container {
+        padding-left: 0.85rem;
+        padding-right: 0.85rem;
+    }
+}

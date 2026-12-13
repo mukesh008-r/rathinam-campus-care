@@ -1,0 +1,21 @@
+# Secrets and environment variables
+.env
+.streamlit/secrets.toml
+
+# Python cache and virtual environment
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# Local SQLite database and uploaded images
+data/
+*.db
+uploads/*
+!uploads/.gitkeep
+
+# Testing and IDE artifacts
+.pytest_cache/
+.vscode/
+.DS_Store
